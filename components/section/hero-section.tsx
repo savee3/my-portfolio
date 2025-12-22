@@ -43,8 +43,8 @@ export function HeroSection() {
               className="w-full sm:w-auto min-w-[180px] md:min-w-[200px] bg-transparent"
             >
               <a
-                href="/resume.pdf"
-                download="YourName_Resume.pdf"
+                href="/Savindi_cv.pdf"
+                download="Savindi_Nayananjalee.pdf"
                 className="flex items-center justify-center"
               >
                 <Download className="mr-2 h-4 w-4" />
